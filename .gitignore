@@ -1,0 +1,7 @@
+# Publish only the report, its screenshots and the README
+/*
+!/.gitignore
+!/README.md
+!/Rapport_TP1_Analyse_Statique_Yassine_Aitaouicha.docx
+!/Rapport_TP1_Analyse_Statique_Yassine_Aitaouicha.pdf
+!/Captures/
